@@ -1,0 +1,16 @@
+
+	/* 页面容器样式 */
+.content.data-v-f52d2d81 {
+		padding: 20rpx 3%; /* 增大内边距，更美观 */
+		width: 94%;
+}
+	
+	/* 标题样式（按需调整） */
+.title.data-v-f52d2d81 {
+		line-height: 1.8em; /* 行高，避免文字拥挤 */
+		font-weight: 700; /* 加粗 */
+		font-size: 40rpx; /* 增大字体（推荐28-36upx，当前32upx适中） */
+		color: #222; /* 标题颜色（深灰更清晰） */
+		margin-bottom: 20rpx; /* 标题下方留空 */
+}
+.art-content.data-v-f52d2d81{line-height:2em}

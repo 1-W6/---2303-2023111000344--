@@ -1,0 +1,1 @@
+<view class="content data-v-f52d2d81"><view class="title data-v-f52d2d81">{{a}}</view><view class="art-content data-v-f52d2d81"><rich-text class="richText data-v-f52d2d81" nodes="{{b}}"></rich-text></view></view>
